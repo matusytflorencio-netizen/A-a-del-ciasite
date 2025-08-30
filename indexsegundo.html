@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Açaí Delícia | Carrinho</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="carrinho.css">
+   
+</head>
+<body>
+    
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>Açaí<span>Delícia</span></h1>
+            </div>
+            
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="página.html#home">Início</a></li>
+                <li><a href="página.html#cardapio">Cardápio</a></li>
+                <li><a href="página.html#beneficios">Benefícios</a></li>
+                <li><a href="página.html#galeria">Galeria</a></li>
+                <li><a href="index1.html" class="ativo">Carrinho</a></li>
+            </ul>
+            
+            <div class="nav-icons">
+                <div class="nav-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    
+    <section class="carrinho-container">
+        <div class="section-title">
+            <h2>Seu Carrinho</h2>
+            <p>Revise seus itens antes de finalizar o pedido</p>
+        </div>
+        
+        <div id="carrinho-vazio" class="carrinho-vazio">
+            <i class="fas fa-shopping-cart"></i>
+            <h3>Seu carrinho está vazio</h3>
+            <p>Adicione alguns itens deliciosos do nosso cardápio!</p>
+            <a href="página.html#cardapio" class="btn">Ver Cardápio</a>
+        </div>
+        
+        <div id="carrinho-cheio" style="display: none;">
+            <div class="carrinho-itens" id="lista-itens">
+                
+            </div>
+            
+            <div class="carrinho-total">
+                <h3>Resumo do Pedido</h3>
+                <div class="total-linha">
+                    <span>Subtotal</span>
+                    <span>R$ <span id="subtotal">0,00</span></span>
+                </div>
+                <div class="total-linha">
+                    <span>Taxa de entrega</span>
+                    <span>R$ <span id="taxa-entrega">5,00</span></span>
+                </div>
+                <div class="total-final">
+                    <span>Total</span>
+                    <span>R$ <span id="total-pedido">0,00</span></span>
+                </div>
+            </div>
+            
+            <div class="carrinho-botoes">
+                <a href="página.html#cardapio" class="btn btn-voltar">Continuar Comprando</a>
+                <button id="finalizar-pedido" class="btn btn-finalizar">Finalizar Pedido</button>
+            </div>
+        </div>
+    </section>
+
+    
+    <div id="modal-confirmacao" class="modal">
+        <div class="modal-conteudo">
+            <span class="fechar-modal">&times;</span>
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Pedido Confirmado!</h2>
+            <p>Seu pedido foi recebido e já está sendo preparado. Em breve você receberá uma mensagem com o tempo de entrega.</p>
+            <p>Obrigado pela preferência!</p>
+            <a href="Index2.html" class="btn">Voltar ao Início</a>
+        </div>
+    </div>
+
+  
+<script src="carrinho.js"></script>
+</body>
+</html>

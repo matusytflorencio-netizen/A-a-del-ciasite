@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Açaí Delícia | Cardápio Completo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="carrinho.css">
+    
+</head>
+<body>
+    
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>Açaí<span>Delícia</span></h1>
+            </div>
+            
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#cardapio">Cardápio</a></li>
+                <li><a href="#beneficios">Benefícios</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="indexsegundo.html" id="carrinho-link">Carrinho</a></li>
+            </ul>
+            
+            <div class="nav-icons">
+                <div class="nav-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+      
+<section class="banner" id="home">
+    <div class="banner-content">
+        <h2>O melhor açaí da região!</h2>
+        <p>Descubra nossa variedade de açaís, guaranás e combinações especiais</p>
+        <div class="banner-buttons">
+            <a href="#cardapio" class="btn">Ver Cardápio</a>
+            <a href="indexsegundo.html" class="btn btn-outline">Fazer Pedido</a>
+        </div>
+    </div>
+
+    <div class="banner-overlay"></div>
+</section>
+
+    <section id="cardapio">
+        <div class="section-title">
+            <h2>Nosso Cardápio</h2>
+            <p>Escolha o tamanho e os acompanhamentos do seu açaí preferido</p>
+        </div>
+        
+        <div class="cardapio-categorias">
+            <button class="categoria-btn active" data-categoria="acai">Açaí</button>
+            <button class="categoria-btn" data-categoria="guarana">Guaraná</button>
+            <button class="categoria-btn" data-categoria="guaracai">Guaraçaí</button>
+        </div>
+        
+        <div class="cardapio-itens">
+            
+            <div class="cardapio-item" data-categoria="acai">
+                <h3>Açaí Tradicional</h3>
+                <div class="tamanhos">
+                    <div class="tamanho">
+                        <span class="preco">R$ 10,00</span>
+                        <span class="medida">300ml</span>
+                    </div>
+                    <div class="tamanho">
+                        <span class="preco">R$ 15,00</span>
+                        <span class="medida">500ml</span>
+                    </div>
+                    <div class="tamanho">
+                        <span class="preco">R$ 20,00</span>
+                        <span class="medida">700ml</span>
+                    </div>
+                    <div class="tamanho">
+                        <span class="preco">R$ 30,00</span>
+                        <span class="medida">1 Litro</span>
+                    </div>
+                </div>
+                
+                <div class="acompanhamentos">
+                    <h4>Acompanhamentos</h4>
+                    <div class="acompanhamentos-lista">
+                        <div class="acompanhamento">Amendoim</div>
+                        <div class="acompanhamento">Castanha</div>
+                        <div class="acompanhamento">Choco Ball</div>
+                        <div class="acompanhamento">Granola</div>
+                        <div class="acompanhamento">Leite em Pó</div>
+                        <div class="acompanhamento">Paçoca</div>
+                        <div class="acompanhamento">Ovomaltine</div>
+                        <div class="acompanhamento">Granulado</div>
+                    </div>
+                </div>
+                
+                <div class="acompanhamentos">
+                    <h4>Coberturas</h4>
+                    <div class="acompanhamentos-lista">
+                        <div class="acompanhamento">Leite Condensado</div>
+                        <div class="acompanhamento">Chocolate</div>
+                        <div class="acompanhamento">Morango</div>
+                        <div class="acompanhamento">Caramelo</div>
+                    </div>
+                </div>
+                
+                <button class="btn adicionar-carrinho" style="margin-top: 20px; display: block; text-align: center; width: 100%;">Fazer Pedido</button>
+            </div>
+            
+            
+            <div class="cardapio-item" data-categoria="guarana">
+                <h3>Guaraná Natural</h3>
+                <div class="tamanhos">
+                    <div class="tamanho">
+                        <span class="preco">R$ 5,00</span>
+                        <span class="medida">300ml</span>
+                    </div>
+                    <div class="tamanho">
+                        <span class="preco">R$ 8,00</span>
+                        <span class="medida">500ml</span>
+                    </div>
+                    <div class="tamanho">
+                        <span class="preco">R$ 12,00</span>
+                        <span class="medida">700ml</span>
+                    </div>
+                    <div class="tamanho">
+                        <span class="preco">R$ 18,00</span>
+                        <span class="medida">1 Litro</span>
+                    </div>
+                </div>
+                
+                <div class="acompanhamentos">
+                    <h4>Sabores</h4>
+                    <div class="acompanhamentos-lista">
+                        <div class="acompanhamento">Natural</div>
+                        <div class="acompanhamento">Limão</div>
+                        <div class="acompanhamento">Uva</div>
+                        <div class="acompanhamento">Maçã Verde</div>
+                    </div>
+                </div>
+                
+                <button class="btn adicionar-carrinho" style="margin-top: 20px; display: block; text-align: center; width: 100%;">Fazer Pedido</button>
+            </div>
+            
+            
+            <div class="cardapio-item" data-categoria="guaracai">
+                <h3>Guaraçaí Especial</h3>
+                <div class="tamanhos">
+                    <div class="tamanho">
+                        <span class="preco">R$ 12,00</span>
+                        <span class="medida">300ml</span>
+                    </div>
+                    <div class="tamanho">
+                        <span class="preco">R$ 18,00</span>
+                        <span class="medida">500ml</span>
+                    </div>
+                    <div class="tamanho">
+                        <span class="preco">R$ 25,00</span>
+                        <span class="medida">700ml</span>
+                    </div>
+                    <div class="tamanho">
+                        <span class="preco">R$ 35,00</span>
+                        <span class="medida">1 Litro</span>
+                    </div>
+                </div>
+                
+                <div class="acompanhamentos">
+                    <h4>Combinação Especial</h4>
+                    <p>Mistura perfeita de açaí e guaraná com 1 cobertura + 2 acompanhamentos</p>
+                </div>
+                
+                <button class="btn adicionar-carrinho" style="margin-top: 20px; display: block; text-align: center; width: 100%;">Fazer Pedido</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="beneficios">
+        <div class="section-title">
+            <h2>Benefícios do Açaí</h2>
+            <p>Descubra por que o açaí é tão especial para sua saúde</p>
+        </div>
+        
+        <div class="beneficios">
+            <div class="beneficio">
+                <div class="beneficio-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h3>Saúde do Coração</h3>
+                <p>Rico em antocianinas, o açaí helps a reduzir o colesterol e manter a saúde cardiovascular.</p>
+            </div>
+            
+            <div class="beneficio">
+                <div class="beneficio-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h3>Energia Natural</h3>
+                <p>Fonte de carboidratos e antioxidantes, fornece energia sustentada para o seu dia.</p>
+            </div>
+            
+            <div class="beneficio">
+                <div class="beneficio-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Fortalecimento Imunológico</h3>
+                <p>Antioxidantes e vitaminas fortalecem o sistema imunológico e combatem radicais livres.</p>
+            </div>
+        </div>
+    </section>
+
+ 
+<section id="galeria">
+    <div class="section-title">
+        <h2>Galeria</h2>
+        <p>Conheça nossos produtos através das imagens</p>
+    </div>
+    
+    <div class="galeria">
+        <div class="galeria-item">
+            <img src="fotos/IMG-20250829-WA0098.jpg" alt="Açaí 1">
+            <span>Açaí 1</span>
+        </div>
+        <div class="galeria-item">
+            <img src="fotos/IMG-20250829-WA0099.jpg" alt="Açaí 2">
+            <span>Açaí 2</span>
+        </div>
+        <div class="galeria-item">
+            <img src="fotos/IMG-20250829-WA0100.jpg" alt="Açaí 3">
+            <span>Açaí 3</span>
+        </div>
+        <div class="galeria-item">
+            <img src="fotos/IMG-20250829-WA0101.jpg" alt="Açaí 4">
+            <span>Açaí 4</span>
+        </div>
+        <div class="galeria-item">
+            <img src="fotos/IMG-20250829-WA0102.jpg" alt="Açaí 5">
+            <span>Açaí 5</span>
+        </div>
+        <div class="galeria-item">
+            <img src="fotos/IMG-20250829-WA0103.jpg" alt="Açaí 6">
+            <span>Açaí 6</span>
+        </div>
+        <div class="galeria-item">
+            <img src="fotos/IMG-20250829-WA0104.jpg" alt="Açaí 7">
+            <span>Açaí 7</span>
+        </div>
+        <div class="galeria-item">
+            <img src="fotos/IMG-20250829-WA0105.jpg" alt="Açaí 8">
+            <span>Açaí 8</span>
+        </div>
+    </div>
+</section>
+
+    
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>Açaí Delícia</h4>
+                <p>O melhor açaí da região, preparado com ingredientes selecionados e muito carinho para você.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Horário de Funcionamento</h4>
+                <ul>
+                    <li>Segunda a Sexta: 9h às 22h</li>
+                    <li>Sábado: 10h às 23h</li>
+                    <li>Domingo: 14h às 20h</li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> Av. Principal, 123 - Centro</li>
+                    <li><i class="fas fa-phone"></i> (84) 9 9420-1349</li>
+                    <li><i class="fas fa-envelope"></i> contato@acaidelicia.com</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 Açaí Delícia - Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <script src="página.js"></script>
+    
+    <div id="assistente-container"></div>
+    
+    <script>
+// Carrega apenas o assistente virtual
+document.addEventListener('DOMContentLoaded', function() {
+    // Carrega o HTML do assistente
+    fetch('indexterceiro.html')
+        .then(response => response.text())
+        .then(html => {
+            document.getElementById('assistente-container').innerHTML = html;
+            
+            // Carrega o CSS do assistente
+            const link = document.createElement('link');
+            link.rel = 'stylesheet';
+            link.href = 'assistente.css';
+            document.head.appendChild(link);
+            
+            // Carrega o JS do assistente
+            const script = document.createElement('script');
+            script.src = 'assistente.js';
+            document.body.appendChild(script);
+        });
+});
+</script>
+
+</body>
+</html>
